@@ -40,4 +40,6 @@ Plan de calidad II: Pruebas de Unidad
 
 ## Calendario
 
-<img width="655" alt="image" src="https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/assets/88725943/0293125c-ef5f-46ba-9568-41f704e36296">
+<img width="900" alt="image" src="https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/assets/88725943/1d9e698e-f257-4ed5-afe0-10008bfa4155">
+<img width="900" alt="image" src="https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/assets/88725943/5e13e796-b40a-4c50-ac34-4788533c48a6">
+
