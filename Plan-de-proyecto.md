@@ -1,5 +1,5 @@
-## Visión
-El proyecto LifeCheck busca enfrentar el desafío de mejorar la calidad de vida mediante una plataforma que ofrece información personalizada basada en encuestas sobre seguridad, medio ambiente, ingresos y salud. Su objetivo es proporcionar tanto a individuos como a empresas análisis y consejos para fomentar decisiones conscientes y promover el bienestar. La necesidad de este proyecto surge de la creciente dificultad en las vidas de las personas y el entorno laboral, donde una comprensión más profunda de factores personales puede conducir a mejoras significativas en la calidad de vida y la productividad. LifeCheck se propone medir su impacto mediante indicadores específicos, demostrando así su efectividad y el valor agregado a sus usuarios.
+## Misión
+LifeCheck ofrece una plataforma que mejora la calidad de vida a través de análisis personalizados sobre seguridad, medio ambiente, ingresos, salud, entre otros factores más, promoviendo decisiones conscientes para bienestar individual y empresarial.
 
 ## WBS
 <img width="843" alt="image" src="https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/assets/88725943/b4b626a2-5acf-4c38-bf3c-d6b81f297c68">
