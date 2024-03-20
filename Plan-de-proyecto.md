@@ -23,7 +23,7 @@ Dependiendo de cada stakeholder, se estará contactando en una periodicidad dife
 Durante la elaboración del proyecto se tiene pensado diferentes herramientas de comunicación entre stakeholders y el equipo. Estas herramientas son entrevistas presenciales o en línea, llamadas telefónicas, encuestas, entre otros recursos necesarios para recopilar información pertinente para el desarrollo del producto.
 
 ## Plan de recursos
-[Link del Trello](www.google.com)
+[Link del Trello](https://trello.com/invite/b/MegcKXCo/ATTI3845a652c7494030948126b80716d74bBE69A125/brain)
 
 ## Plan de calidad
 Plan de calidad I: Definir la métrica
