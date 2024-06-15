@@ -26,6 +26,8 @@ https://youtu.be/Vo62eGZkw44
 
 [Casos de Prueba Manuales - Brain.xlsx](https://github.com/user-attachments/files/15845734/Casos.de.Prueba.Manuales.-.Brain.xlsx)
 
+[Casos de Prueba Manuales - Brain.xlsx.pdf](https://github.com/user-attachments/files/15845769/Casos.de.Prueba.Manuales.-.Brain.xlsx.pdf)
+
 [Bitácora de Ejecución de Pruebas.pdf](https://github.com/user-attachments/files/15845735/Bitacora.de.Ejecucion.de.Pruebas.pdf)
 
 [Cumplimiento de requerimiento.pdf](https://github.com/user-attachments/files/15845636/Cumplimiento.de.requerimiento.pdf)
