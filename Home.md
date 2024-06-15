@@ -14,3 +14,7 @@
 [Documento de Requerimientos con apego en estándares internacionales - Brain.pdf](https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/files/14670292/Documento.de.Requerimientos.con.apego.en.estandares.internacionales.-.Brain.pdf)
 
 [Plan de Calidad - Brain.pdf](https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/files/14670294/Plan.de.Calidad.-.Brain.pdf)
+
+##  Entregables finales 14 de Junio del 2024
+[LifeCheck Presentación Final.pdf](https://github.com/user-attachments/files/15845185/LifeCheck.Presentacion.Final.pdf)
+
