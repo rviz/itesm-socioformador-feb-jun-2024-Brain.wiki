@@ -18,3 +18,5 @@
 ##  Entregables finales 14 de Junio del 2024
 [LifeCheck Presentación Final.pdf](https://github.com/user-attachments/files/15845185/LifeCheck.Presentacion.Final.pdf)
 
+[Criterios de éxito del proyecto_Brain.pdf](https://github.com/user-attachments/files/15845189/Criterios.de.exito.del.proyecto_Brain.pdf)
+
