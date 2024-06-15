@@ -18,6 +18,9 @@
 ##  Entregables finales 14 de Junio del 2024
 [LifeCheck Presentación Final.pdf](https://github.com/user-attachments/files/15845185/LifeCheck.Presentacion.Final.pdf)
 
+Video 1:
+https://youtu.be/LpAuPsOelxw
+
 [Casos de Prueba Manuales - Brain.xlsx](https://github.com/user-attachments/files/15845734/Casos.de.Prueba.Manuales.-.Brain.xlsx)
 
 [Bitácora de Ejecución de Pruebas.pdf](https://github.com/user-attachments/files/15845735/Bitacora.de.Ejecucion.de.Pruebas.pdf)
