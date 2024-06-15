@@ -27,3 +27,5 @@
 [Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/15845629/Lecciones.Aprendidas.pdf)
 
 [Gráfica de velocidad.pdf](https://github.com/user-attachments/files/15845640/Grafica.de.velocidad.pdf)
+
+[Bitácora de ejecución de pruebas.pdf](https://github.com/user-attachments/files/15845721/allure.reports.pdf)
