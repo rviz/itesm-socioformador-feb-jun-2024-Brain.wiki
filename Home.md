@@ -18,5 +18,12 @@
 ##  Entregables finales 14 de Junio del 2024
 [LifeCheck Presentación Final.pdf](https://github.com/user-attachments/files/15845185/LifeCheck.Presentacion.Final.pdf)
 
-[Criterios de éxito del proyecto_Brain.pdf](https://github.com/user-attachments/files/15845189/Criterios.de.exito.del.proyecto_Brain.pdf)
+[Cumplimiento de requerimiento.pdf](https://github.com/user-attachments/files/15845636/Cumplimiento.de.requerimiento.pdf)
 
+[Adherencia al manifiesto ágil y sus principios.pdf](https://github.com/user-attachments/files/15845637/Adherencia.al.manifiesto.agil.y.sus.principios.pdf)
+
+[Satisfacción del cliente.pdf](https://github.com/user-attachments/files/15845639/Satisfaccion.del.cliente.pdf)
+
+[Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/15845629/Lecciones.Aprendidas.pdf)
+
+[Gráfica de velocidad.pdf](https://github.com/user-attachments/files/15845640/Grafica.de.velocidad.pdf)
