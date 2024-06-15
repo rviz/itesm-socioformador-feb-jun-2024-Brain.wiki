@@ -8,7 +8,7 @@
 
 
 
-## Descargas de archivos relacionados a la entrega final del reto
+## Descargas de archivos relacionados a la entrega final de Planeación de software
 [Documento de Administración - Brain.pdf](https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/files/14670291/Documento.de.Administracion.-.Brain.pdf)
 
 [Documento de Requerimientos con apego en estándares internacionales - Brain.pdf](https://github.com/wizelineacademy/itesm-socioformador-feb-jun-2024-Brain/files/14670292/Documento.de.Requerimientos.con.apego.en.estandares.internacionales.-.Brain.pdf)
@@ -17,6 +17,10 @@
 
 ##  Entregables finales 14 de Junio del 2024
 [LifeCheck Presentación Final.pdf](https://github.com/user-attachments/files/15845185/LifeCheck.Presentacion.Final.pdf)
+
+[Casos de Prueba Manuales - Brain.xlsx](https://github.com/user-attachments/files/15845734/Casos.de.Prueba.Manuales.-.Brain.xlsx)
+
+[Bitácora de Ejecución de Pruebas.pdf](https://github.com/user-attachments/files/15845735/Bitacora.de.Ejecucion.de.Pruebas.pdf)
 
 [Cumplimiento de requerimiento.pdf](https://github.com/user-attachments/files/15845636/Cumplimiento.de.requerimiento.pdf)
 
